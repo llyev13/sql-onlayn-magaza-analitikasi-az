@@ -6,7 +6,8 @@ Layihədə GROUP BY, SUM, AVG, CASE, alt sorğular və tarix funksiyalarından i
 
 Dataset tədris məqsədilə sintetik yaradılıb; nəticələr real bazar göstəricisi deyil.
 
-Layihə və kod: [GitHub linki]
+Layihə və kod: https://github.com/llyev13/sql-onlayn-magaza-analitikasi-az
 
 #SQL #DataAnalytics #SQLite #DataAnalysis #Referat
+
 
